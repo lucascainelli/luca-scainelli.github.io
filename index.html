@@ -420,32 +420,90 @@
     @media (max-width: 700px) {
       header {
         grid-template-columns: 1fr;
-        grid-template-rows: auto 200px;
+        grid-template-rows: auto 300px;
         min-height: auto;
       }
 
-      .header-left { padding: 2.5rem 5vw 2rem; justify-content: flex-start; }
+      .header-left {
+        padding: 2rem 5vw 1.8rem;
+        justify-content: flex-start;
+      }
 
-      .cred-band { gap: 1.5rem; }
+      .header-tag {
+        margin-bottom: 1rem;
+      }
+
+      .header-name {
+        font-size: clamp(2.6rem, 11vw, 3.4rem);
+      }
+
+      .header-roles {
+        margin-top: 1.2rem;
+        font-size: 0.7rem;
+      }
+
+      .header-roles span {
+        display: block;
+        margin-right: 0;
+      }
+
+      .header-portrait img {
+        object-position: center 30%;
+      }
+
+      .cred-band {
+        padding: 1.4rem 5vw;
+        gap: 1.2rem;
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
       .cred-sep { display: none; }
 
-      .services-header { flex-direction: column; gap: 0.5rem; }
+      .cred-number {
+        font-size: clamp(1.8rem, 6vw, 2.2rem);
+      }
+
+      .cred-statement {
+        max-width: 100%;
+        padding-top: 0.2rem;
+      }
+
+      .intro {
+        padding: 3rem 5vw 2.5rem;
+      }
+
+      .services-header {
+        flex-direction: column;
+        gap: 0.5rem;
+        padding: 3rem 5vw 1.5rem;
+      }
+
+      .services-title {
+        font-size: clamp(1.4rem, 6vw, 1.8rem);
+      }
 
       .services-grid {
         grid-template-columns: 1fr;
-        padding: 0 0 4rem;
+        padding: 0 0 3rem;
       }
 
-      .service-card { padding: 2rem 5vw; }
+      .service-card { padding: 1.8rem 5vw; }
 
       .contact-section {
         grid-template-columns: 1fr;
-        gap: 3rem;
+        gap: 2.5rem;
+        padding: 3.5rem 5vw;
+      }
+
+      .contact-headline {
+        font-size: clamp(1.3rem, 5vw, 1.7rem);
       }
 
       .edg-block {
         grid-template-columns: 1fr;
-        margin: 0 0 4rem;
+        margin: 0 0 3.5rem;
+        padding: 2.5rem 5vw;
       }
 
       footer { flex-direction: column; gap: 0.5rem; text-align: center; }
@@ -457,7 +515,7 @@
 <!-- HEADER -->
 <header>
   <div class="header-left">
-    <div class="header-tag">Media Kit · 2026</div>
+
     <div class="header-name">
       Luca
       <span class="surname">Scainelli</span>
@@ -551,7 +609,7 @@
     </div>
     <div class="contact-item">
       <span class="c-type">Telefono</span>
-      <a href="tel:+393487919400">+39 348 791 9400</a>
+      <a href="tel:+393793809686">+39 379 380 9686</a>
     </div>
     <div class="contact-item">
       <span class="c-type">Sede</span>
